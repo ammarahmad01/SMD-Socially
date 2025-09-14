@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000"
+    tools:context=".StoryActivity">
+
+    <ImageView
+        android:id="@+id/status_bar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:adjustViewBounds="true"
+        android:scaleType="fitXY"
+        android:src="@drawable/status_bl" />
+
+    <ImageView
+        android:id="@+id/storyImage"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        android:layout_below="@id/status_bar"
+        android:src="@drawable/sample_story1" />
+
+    <LinearLayout
+        android:id="@+id/userInfoBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:padding="8dp"
+        android:layout_below="@id/status_bar">
+
+        <!-- Profile Picture -->
+        <ImageView
+            android:id="@+id/profileImage"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:src="@drawable/pro"
+            android:scaleType="centerCrop"
+            android:background="@drawable/circle_avatar"
+            android:padding="2dp"/>
+
+        <!-- Username + Time -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginStart="8dp">
+
+            <TextView
+                android:id="@+id/username"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="craig_love"
+                android:textColor="#fff"
+                android:textStyle="bold"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/storyTime"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="2h"
+                android:textColor="#ccc"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <!-- Close Button (top-right) -->
+        <ImageView
+            android:id="@+id/closeButton"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:layout_weight="1"
+            android:src="@drawable/close"
+            android:layout_marginLeft="200dp"
+            />
+    </LinearLayout>
+
+    <!-- Bottom Message Box -->
+    <LinearLayout
+        android:id="@+id/messageBar"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_alignParentBottom="true"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:padding="8dp"
+        android:background="#000">
+
+        <!-- Camera Icon -->
+        <ImageView
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:src="@drawable/ic_camera"
+            android:layout_marginEnd="8dp"/>
+
+        <!-- Message Input -->
+        <EditText
+            android:id="@+id/messageInput"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_weight="1"
+            android:hint="Send Message"
+            android:textColor="#fff"
+            android:textSize="14sp"
+            android:paddingHorizontal="12dp"
+            android:background="@drawable/message_input_bg"
+            android:inputType="textCapSentences"
+            android:ellipsize="end" />
+
+
+        <!-- Send Icon -->
+        <ImageView
+            android:id="@+id/sendIcon"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:src="@drawable/share_br"
+            android:layout_marginStart="8dp"/>
+
+        <ImageView
+            android:id="@+id/moreIcon"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:src="@drawable/options"
+            android:layout_marginStart="8dp"/>
+    </LinearLayout>
+
+
+
+
+</RelativeLayout>
